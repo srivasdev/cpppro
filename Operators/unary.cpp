@@ -32,7 +32,7 @@ if(cond1 && cond2 && cond3) {
     cout << "All conditions are true" << endl;
 }
 else {
-    cout << "All condition are not true" << endl;
+    cout << "All condition r not true" << endl;
 }
 
     return 0;
